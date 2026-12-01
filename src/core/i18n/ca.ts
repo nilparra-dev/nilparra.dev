@@ -175,7 +175,8 @@ export const ca: Catalog = {
 
   'welcome.title': 'Benvinguda',
   'welcome.greeting': 'Hola, soc {name}',
-  'welcome.intro': 'M’interessen les xarxes, la ciberseguretat i la intel·ligència artificial. Aquí tens els meus projectes, la meva experiència i com contactar amb mi. I sí, l’escriptori funciona: finestres, fitxers i jocs, tot al teu navegador.',
+  'welcome.tagline': 'Ciberseguretat i administració de sistemes',
+  'welcome.intro': 'Vaig crear Wooster per desar directes de Twitch i tornar-los a veure amb el xat sincronitzat. Amb Antevue volia esbrinar quines dades ajuden a predir el resultat d’un partit de futbol.',
   'welcome.exploreProjects': 'Veure els meus projectes',
   'welcome.aboutMe': 'Sobre mi',
   'welcome.contact': 'Contacte',

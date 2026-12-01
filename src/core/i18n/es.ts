@@ -189,7 +189,8 @@ export const es = {
   /* --- Welcome app -------------------------------------------------- */
   'welcome.title': 'Bienvenida',
   'welcome.greeting': 'Hola, soy {name}',
-  'welcome.intro': 'Me interesan las redes, la ciberseguridad y la inteligencia artificial. Aquí tienes mis proyectos, mi experiencia y cómo contactar conmigo. Y sí, el escritorio funciona: ventanas, archivos y juegos, todo en tu navegador.',
+  'welcome.tagline': 'Ciberseguridad y administración de sistemas',
+  'welcome.intro': 'Creé Wooster para guardar directos de Twitch y volver a verlos con el chat sincronizado. Con Antevue quise averiguar qué datos ayudan a predecir el resultado de un partido de fútbol.',
   'welcome.exploreProjects': 'Ver mis proyectos',
   'welcome.aboutMe': 'Sobre mí',
   'welcome.contact': 'Contacto',

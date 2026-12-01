@@ -24,7 +24,6 @@ export function WelcomeApp() {
   const launch = useAppLauncher();
   const openExternal = useOpenExternal();
 
-  const tagline = pick(PROFILE.tagline, locale);
   const cvUrl = PROFILE.cvUrl ? pick(PROFILE.cvUrl, locale) : null;
   const job = PROFILE.experience[0];
   /* The facts come from the profile, so they always match "About me". */
@@ -52,7 +51,7 @@ export function WelcomeApp() {
         />
         <div className="u-grow">
           <h1 className="app-welcome-greeting">{t('welcome.greeting', { name: PROFILE.shortName })}</h1>
-          <p className="app-welcome-tagline">{tagline}</p>
+          <p className="app-welcome-tagline">{t('welcome.tagline')}</p>
         </div>
       </div>
 

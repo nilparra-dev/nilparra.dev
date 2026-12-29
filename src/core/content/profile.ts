@@ -127,15 +127,15 @@ export const PROFILE: ProfileContent = {
   bio: {
     es: [
       'Me apasiona la ciberseguridad. Me gusta entender cómo funcionan los sistemas, identificar sus vulnerabilidades y buscar formas nuevas de protegerlos.',
-      'Fuera de clase hago proyectos propios. Desarrollo OpenCyber, un agente para auditar la seguridad de webs y API, y Tonka, una herramienta para seguir tareas con Git. También he publicado Wooster, una herramienta para VODs de Twitch, y he hecho Antevue, un proyecto de predicción de partidos de fútbol con machine learning.',
+      'Desarrollo proyectos propios como OpenCyber, un agente para auditar la seguridad de webs y API, y Tonka, una herramienta para seguir tareas con Git. También he publicado Wooster, una herramienta para VODs de Twitch, y he hecho Antevue, un proyecto de predicción de partidos de fútbol con machine learning.',
     ],
     ca: [
       'M’apassiona la ciberseguretat. M’agrada entendre com funcionen els sistemes, identificar-ne les vulnerabilitats i buscar maneres noves de protegir-los.',
-      'Fora de classe faig projectes propis. Desenvolupo OpenCyber, un agent per auditar la seguretat de webs i API, i Tonka, una eina per seguir tasques amb Git. També he publicat Wooster, una eina per a VODs de Twitch, i he fet Antevue, un projecte de predicció de partits de futbol amb machine learning.',
+      'Desenvolupo projectes propis com OpenCyber, un agent per auditar la seguretat de webs i API, i Tonka, una eina per seguir tasques amb Git. També he publicat Wooster, una eina per a VODs de Twitch, i he fet Antevue, un projecte de predicció de partits de futbol amb machine learning.',
     ],
     en: [
       'I am passionate about cybersecurity. I like understanding how systems work, identifying their vulnerabilities and finding new ways to protect them.',
-      'Outside class I build my own projects. I develop OpenCyber, an agent for testing the security of websites and APIs, and Tonka, a tool for tracking work with Git. I also published Wooster, a Twitch VOD tool, and built Antevue, a machine learning project that forecasts football matches.',
+      'I build my own projects, such as OpenCyber, an agent for testing the security of websites and APIs, and Tonka, a tool for tracking work with Git. I also published Wooster, a Twitch VOD tool, and built Antevue, a machine learning project that forecasts football matches.',
     ],
   },
 

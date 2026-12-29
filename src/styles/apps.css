@@ -1216,6 +1216,13 @@
   color: var(--w95-text-secondary);
 }
 
+.about-tasks {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  list-style: square;
+  line-height: 1.45;
+}
+
 .about-study-logo {
   display: block;
   box-sizing: border-box;

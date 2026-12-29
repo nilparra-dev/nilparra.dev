@@ -60,6 +60,283 @@ export interface ProjectContent {
 
 export const PROJECTS: ProjectContent[] = [
   {
+    id: 'opencyber',
+    slug: 'opencyber',
+    title: {
+      es: 'OpenCyber',
+      ca: 'OpenCyber',
+      en: 'OpenCyber',
+    },
+    summary: {
+      es: 'Agente de terminal de código abierto para auditar webs y API con autorización. Prueba una hipótesis cada vez y entrega un informe con las pruebas de cada fallo. Es un fork de opencode.',
+      ca: 'Agent de terminal de codi obert per auditar webs i API amb autorització. Prova una hipòtesi cada vegada i lliura un informe amb les proves de cada error. És un fork d’opencode.',
+      en: 'Open source terminal agent for authorized web and API security testing. It tests one hypothesis at a time and writes a report with the evidence for each finding. It is a fork of opencode.',
+    },
+    highlights: {
+      es: [
+        'Guarda cada petición y su respuesta, y las enlaza con el fallo que demuestran',
+        'Un segundo agente revisa los hallazgos antes de darlos por confirmados',
+        'Exporta el informe con los pasos para reproducir cada fallo y cómo corregirlo',
+        'Modo assessment, que limita las pruebas a los objetivos autorizados',
+        'Binarios para Linux y Windows, sin necesidad de instalar Kali ni Docker',
+      ],
+      ca: [
+        'Desa cada petició i la seva resposta, i les enllaça amb l’error que demostren',
+        'Un segon agent revisa les troballes abans de donar-les per confirmades',
+        'Exporta l’informe amb els passos per reproduir cada error i com corregir-lo',
+        'Mode assessment, que limita les proves als objectius autoritzats',
+        'Binaris per a Linux i Windows, sense haver d’instal·lar Kali ni Docker',
+      ],
+      en: [
+        'Stores each request with its response and links them to the finding they prove',
+        'A second agent reviews findings before they are confirmed',
+        'Exports a report with the steps to reproduce each finding and how to fix it',
+        'Assessment mode, which limits testing to the authorized targets',
+        'Binaries for Linux and Windows, with no need to install Kali or Docker',
+      ],
+    },
+    description: {
+      es: [
+        'OpenCyber es un agente de terminal para pruebas de seguridad en webs y API propias o con permiso por escrito. Se le indica el objetivo, estudia la aplicación, prueba una hipótesis cada vez y redacta el informe.',
+        'Parte de opencode, que aporta el agente, la interfaz de terminal y la conexión con los modelos. Sobre esa base añadí el registro del alcance, el archivo de pruebas en SQLite, las herramientas de auditoría, la revisión de hallazgos y la exportación de informes. El fork sigue las versiones de opencode.',
+        'Por defecto arranca en modo libre, sin restricciones de alcance ni de permisos. El modo assessment las activa y pide aprobación antes de las pruebas intrusivas. Las tareas con Kali son opcionales y se ejecutan en contenedores Docker.',
+      ],
+      ca: [
+        'OpenCyber és un agent de terminal per a proves de seguretat en webs i API pròpies o amb permís per escrit. Se li indica l’objectiu, estudia l’aplicació, prova una hipòtesi cada vegada i redacta l’informe.',
+        'Parteix d’opencode, que aporta l’agent, la interfície de terminal i la connexió amb els models. Sobre aquesta base hi vaig afegir el registre de l’abast, l’arxiu de proves en SQLite, les eines d’auditoria, la revisió de troballes i l’exportació d’informes. El fork segueix les versions d’opencode.',
+        'Per defecte arrenca en mode lliure, sense restriccions d’abast ni de permisos. El mode assessment les activa i demana aprovació abans de les proves intrusives. Les tasques amb Kali són opcionals i s’executen en contenidors Docker.',
+      ],
+      en: [
+        'OpenCyber is a terminal agent for security testing of web apps and APIs you own or have written permission to test. Give it a target and it maps the application, tests one hypothesis at a time and writes the report.',
+        'It is built on opencode, which provides the agent, the terminal interface and the connection to the models. On top of that I added scope records, an evidence archive in SQLite, assessment tools, findings review and report export. The fork follows opencode releases.',
+        'It starts in free mode by default, with no scope or permission limits. Assessment mode turns them on and asks for approval before intrusive tests. Kali jobs are optional and run in Docker containers.',
+      ],
+    },
+    logo: 'portfolio/opencyber.svg',
+    technologies: ['typescript', 'bun', 'sqlite', 'docker', 'githubActions'],
+    repo: { kind: 'public', url: 'https://github.com/nilparra-dev/opencyber' },
+    links: [
+      { id: 'web', label: 'opencyber.tech', url: 'https://opencyber.tech' },
+    ],
+    demoUrl: null,
+    screenshots: [
+      {
+        src: 'portfolio/opencyber-audit.png',
+        full: 'portfolio/opencyber-audit@2x.png',
+        alt: {
+          es: 'Terminal de OpenCyber con un fallo confirmado: un usuario puede leer las facturas de otro',
+          ca: 'Terminal d’OpenCyber amb un error confirmat: un usuari pot llegir les factures d’un altre',
+          en: 'OpenCyber terminal with a confirmed finding: one user can read another user’s invoices',
+        },
+      },
+      {
+        src: 'portfolio/opencyber-report.png',
+        full: 'portfolio/opencyber-report@2x.png',
+        alt: {
+          es: 'Página de un informe de ejemplo con la gravedad, el impacto y la solución de un fallo',
+          ca: 'Pàgina d’un informe d’exemple amb la gravetat, l’impacte i la solució d’un error',
+          en: 'Page of a sample report with the severity, impact and fix for a finding',
+        },
+      },
+    ],
+    year: '2026',
+    status: 'published',
+  },
+  {
+    id: 'antevue',
+    slug: 'antevue',
+    title: {
+      es: 'Antevue',
+      ca: 'Antevue',
+      en: 'Antevue',
+    },
+    summary: {
+      es: 'Proyecto de investigación sobre cómo predecir mejor los partidos de fútbol con machine learning y datos profesionales de eventos y tracking. Desplegado en un servidor Linux con Docker, PostgreSQL y Airflow.',
+      ca: 'Projecte de recerca sobre com predir millor els partits de futbol amb machine learning i dades professionals d’esdeveniments i tracking. Desplegat en un servidor Linux amb Docker, PostgreSQL i Airflow.',
+      en: 'Research project on forecasting football matches better with machine learning and professional event and tracking data. Deployed on a Linux server with Docker, PostgreSQL and Airflow.',
+    },
+    highlights: {
+      es: [
+        'Servidor Linux con Docker y PostgreSQL, y cada jornada automatizada con Airflow y systemd',
+        'Datos profesionales de proveedores comerciales, los mismos que usan los clubes: eventos, tracking de jugadores, alineaciones y xG',
+        'Pipeline de datos idempotente, con cada respuesta guardada en bruto y reconciliada hasta que el proveedor deja de corregirla',
+        'Variables por temporada validadas en el tiempo para evitar fugas de información',
+        'Modelos Dixon-Coles y LightGBM ajustados con Optuna, con calibración y backtest',
+      ],
+      ca: [
+        'Servidor Linux amb Docker i PostgreSQL, i cada jornada automatitzada amb Airflow i systemd',
+        'Dades professionals de proveïdors comercials, les mateixes que fan servir els clubs: esdeveniments, tracking de jugadors, alineacions i xG',
+        'Pipeline de dades idempotent, amb cada resposta desada en brut i reconciliada fins que el proveïdor deixa de corregir-la',
+        'Variables per temporada validades en el temps per evitar fuites d’informació',
+        'Models Dixon-Coles i LightGBM ajustats amb Optuna, amb calibratge i backtest',
+      ],
+      en: [
+        'Linux server with Docker and PostgreSQL, and every matchday automated with Airflow and systemd',
+        'Professional data from commercial providers, the same kind clubs use: events, player tracking, lineups and xG',
+        'Idempotent data pipeline: every response is stored raw and reconciled until the provider stops correcting it',
+        'Per-season features validated point in time to avoid information leaks',
+        'Dixon-Coles and LightGBM models tuned with Optuna, with calibration and backtesting',
+      ],
+    },
+    description: {
+      es: [
+        'Antevue es un proyecto de investigación sobre cómo predecir mejor los partidos de fútbol con aprendizaje automático, y sobre qué información del juego mejora de verdad una previsión. No es solo un modelo: es un sistema completo que se despliega, se automatiza y se mantiene en un servidor Linux.',
+        'El servidor ejecuta los servicios en contenedores Docker con PostgreSQL como base de datos. Airflow y un servicio systemd lanzan el ciclo de cada jornada sin intervención manual, Grafana se encarga de la monitorización y las pruebas con pytest se ejecutan en GitHub Actions. Un panel interno en React y FastAPI muestra cada previsión, que queda guardada en un registro inmutable: el rendimiento siempre se mide con previsiones hechas antes del partido.',
+        'Trabaja con datos profesionales de proveedores comerciales: los eventos de cada jugada, el tracking de jugadores y balón, las alineaciones y el xG (goles esperados). Cada respuesta se guarda en bruto con su hash, la ingesta es idempotente y un ciclo de reconciliación vuelve a pedir los partidos hasta que el proveedor deja de corregirlos. Las variables se validan en el tiempo para que el modelo nunca aprenda de información que aún no existía antes del partido, y el entrenamiento se bloquea si no pasan esas comprobaciones.',
+        'Los goles se modelan con Dixon-Coles, un modelo estadístico basado en la distribución de Poisson, y los córners, las tarjetas y las estadísticas de jugadores con LightGBM ajustado con Optuna. Cada modelo pasa calibración y backtest antes de llegar a producción. El proyecto sigue en desarrollo activo: el sistema ya funciona cada jornada mientras se comparan modelos y conjuntos de variables.',
+      ],
+      ca: [
+        'Antevue és un projecte de recerca sobre com predir millor els partits de futbol amb aprenentatge automàtic, i sobre quina informació del joc millora de veritat una previsió. No és només un model: és un sistema complet que es desplega, s’automatitza i es manté en un servidor Linux.',
+        'El servidor executa els serveis en contenidors Docker amb PostgreSQL com a base de dades. Airflow i un servei systemd llancen el cicle de cada jornada sense intervenció manual, Grafana s’encarrega de la monitorització i les proves amb pytest s’executen a GitHub Actions. Un panell intern en React i FastAPI mostra cada previsió, que queda desada en un registre immutable: el rendiment sempre es mesura amb previsions fetes abans del partit.',
+        'Treballa amb dades professionals de proveïdors comercials: els esdeveniments de cada jugada, el tracking de jugadors i pilota, les alineacions i l’xG (gols esperats). Cada resposta es desa en brut amb el seu hash, la ingesta és idempotent i un cicle de reconciliació torna a demanar els partits fins que el proveïdor deixa de corregir-los. Les variables es validen en el temps perquè el model no aprengui mai d’informació que encara no existia abans del partit, i l’entrenament es bloqueja si no passen aquestes comprovacions.',
+        'Els gols es modelen amb Dixon-Coles, un model estadístic basat en la distribució de Poisson, i els còrners, les targetes i les estadístiques de jugadors amb LightGBM ajustat amb Optuna. Cada model passa calibratge i backtest abans d’arribar a producció. El projecte continua en desenvolupament actiu: el sistema ja funciona cada jornada mentre es comparen models i conjunts de variables.',
+      ],
+      en: [
+        'Antevue is a research project on how to forecast football matches better with machine learning, and on which information about the game really improves a forecast. It is more than a model: it is a complete system that is deployed, automated and maintained on a Linux server.',
+        'The server runs the services in Docker containers with PostgreSQL as the database. Airflow and a systemd service launch the matchday cycle without manual steps, Grafana handles monitoring and the pytest suite runs on GitHub Actions. An internal React and FastAPI panel shows every forecast, which lands in an immutable ledger: performance is always measured on forecasts made before kick-off.',
+        'It works with professional data from commercial providers: event data for every action, tracking of the players and the ball, lineups and xG (expected goals). Every response is stored raw with its hash, ingestion is idempotent and a reconciliation loop re-fetches matches until the provider stops correcting them. Features are validated point in time so the model never learns from information that did not exist yet before the match, and training stays blocked until they pass those checks.',
+        'Goals are modelled with Dixon-Coles, a statistical model based on the Poisson distribution, and corners, cards and player statistics with LightGBM tuned by Optuna. Every model goes through calibration and backtesting before it reaches production. The project is under active development: the system already runs every matchday while models and feature sets are still being compared.',
+      ],
+    },
+    logo: 'portfolio/antevue.svg',
+    technologies: [
+      'python',
+      'lightgbm',
+      'optuna',
+      'fastapi',
+      'postgresql',
+      'airflow',
+      'react',
+      'typescript',
+      'docker',
+      'grafana',
+      'pytest',
+      'githubActions',
+    ],
+    repo: {
+      kind: 'closed',
+      note: {
+        es: 'El repositorio y los datos son privados. Puedo explicar la arquitectura o hacer una demostración.',
+        ca: 'El repositori i les dades són privats. Puc explicar l’arquitectura o fer una demostració.',
+        en: 'The repository and the data are private. I can walk through the architecture or give a demo.',
+      },
+    },
+    links: [],
+    demoUrl: null,
+    screenshots: [
+      {
+        src: 'portfolio/antevue-kickoff.png',
+        full: 'portfolio/antevue-kickoff@2x.png',
+        alt: {
+          es: 'Ciclo de una previsión partido por el pitido inicial: lo que se calcula antes del partido y lo que se hace después del final',
+          ca: 'Cicle d’una previsió partit pel xiulet inicial: el que es calcula abans del partit i el que es fa després del final',
+          en: 'Forecast cycle split at kick-off: what is computed before the match and what happens after full time',
+        },
+      },
+      {
+        src: 'portfolio/antevue-architecture.png',
+        full: 'portfolio/antevue-architecture@2x.png',
+        alt: {
+          es: 'Arquitectura de Antevue: de los datos del partido a la previsión, con la puerta de entrenamiento y la infraestructura que la mantiene',
+          ca: 'Arquitectura d’Antevue: de les dades del partit a la previsió, amb la porta d’entrenament i la infraestructura que la manté',
+          en: 'Antevue architecture: from match data to the forecast, with the training gate and the infrastructure that keeps it running',
+        },
+      },
+    ],
+    year: '2026',
+    status: 'published',
+  },
+  {
+    id: 'tonka',
+    slug: 'tonka',
+    title: {
+      es: 'Tonka',
+      ca: 'Tonka',
+      en: 'Tonka',
+    },
+    summary: {
+      es: 'Herramienta de línea de comandos en Rust que sigue las tareas con comentarios TODO y Git, y dice qué tarea cambió cada línea de código. En versión candidata.',
+      ca: 'Eina de línia d’ordres en Rust que segueix les tasques amb comentaris TODO i Git, i diu quina tasca va canviar cada línia de codi. En versió candidata.',
+      en: 'Command-line tool in Rust that tracks work with TODO comments and Git, and tells you which task changed each line of code. Currently a release candidate.',
+    },
+    highlights: {
+      es: [
+        'Encuentra la tarea de una línea aunque el TODO ya no exista',
+        'No necesita servidor: las tareas son archivos de una línea dentro del repositorio',
+        'Detecta en cada rama las referencias a tareas que se han roto',
+        'Convierte los TODO que ya existen y enseña los cambios antes de aplicarlos',
+        'Se instala con npm, Homebrew, Scoop o Cargo en Windows, macOS y Linux',
+      ],
+      ca: [
+        'Troba la tasca d’una línia encara que el TODO ja no existeixi',
+        'No necessita servidor: les tasques són fitxers d’una línia dins del repositori',
+        'Detecta a cada branca les referències a tasques que s’han trencat',
+        'Converteix els TODO que ja existeixen i ensenya els canvis abans d’aplicar-los',
+        'S’instal·la amb npm, Homebrew, Scoop o Cargo a Windows, macOS i Linux',
+      ],
+      en: [
+        'Finds the task behind a line even after the TODO is gone',
+        'Needs no server: tasks are one-line files inside the repository',
+        'Catches broken task references on each branch',
+        'Converts existing TODOs and shows the changes before applying them',
+        'Installs with npm, Homebrew, Scoop or Cargo on Windows, macOS and Linux',
+      ],
+    },
+    description: {
+      es: [
+        'Un TODO se borra al terminar el trabajo y, meses después, nadie recuerda por qué se escribió esa línea. Tonka guarda la relación entre la tarea, el código y el commit en el propio repositorio.',
+        'Cada tarea abierta es un archivo en la carpeta TONKA y tiene un identificador que se escribe en el TODO y en el mensaje del commit. Al cerrarla, el archivo desaparece y Git conserva el historial. El comando why recorre ese historial y devuelve la tarea de una línea concreta.',
+        'Tonka no sustituye a GitHub Issues: la conversación se queda allí y Tonka une la tarea con las líneas y los commits. Tiene licencia MIT.',
+      ],
+      ca: [
+        'Un TODO s’esborra en acabar la feina i, mesos després, ningú recorda per què es va escriure aquella línia. Tonka desa la relació entre la tasca, el codi i el commit al mateix repositori.',
+        'Cada tasca oberta és un fitxer a la carpeta TONKA i té un identificador que s’escriu al TODO i al missatge del commit. En tancar-la, el fitxer desapareix i Git en conserva l’historial. L’ordre why recorre aquest historial i retorna la tasca d’una línia concreta.',
+        'Tonka no substitueix GitHub Issues: la conversa es queda allà i Tonka uneix la tasca amb les línies i els commits. Té llicència MIT.',
+      ],
+      en: [
+        'A TODO gets deleted when the work is finished and, months later, nobody remembers why that line was written. Tonka keeps the link between the task, the code and the commit in the repository itself.',
+        'Each open task is a file in the TONKA folder, with an ID that goes in the TODO and in the commit message. Closing the task deletes the file and Git keeps the history. The why command walks that history and returns the task behind a given line.',
+        'Tonka does not replace GitHub Issues: the discussion stays there and Tonka ties the task to its lines and commits. It is MIT licensed.',
+      ],
+    },
+    logo: 'portfolio/tonka.svg',
+    technologies: ['rust', 'git', 'githubActions'],
+    repo: { kind: 'public', url: 'https://github.com/nilparra-dev/tonka' },
+    links: [
+      { id: 'web', label: 'tonka.udyat.dev', url: 'https://tonka.udyat.dev' },
+      { id: 'npm', label: 'npm', url: 'https://www.npmjs.com/package/@udyat/tonka' },
+    ],
+    demoUrl: null,
+    screenshots: [
+      {
+        src: 'portfolio/tonka-why.png',
+        alt: {
+          es: 'Terminal donde tonka why muestra la tarea que cambió una línea',
+          ca: 'Terminal on tonka why mostra la tasca que va canviar una línia',
+          en: 'Terminal where tonka why shows the task that changed a line',
+        },
+      },
+      {
+        src: 'portfolio/tonka-plan.png',
+        alt: {
+          es: 'Terminal que crea una tarea y la enlaza con un TODO y un commit',
+          ca: 'Terminal que crea una tasca i l’enllaça amb un TODO i un commit',
+          en: 'Terminal creating a task and linking it to a TODO and a commit',
+        },
+      },
+      {
+        src: 'portfolio/tonka-done.png',
+        alt: {
+          es: 'Terminal que cierra la tarea al sustituir el TODO por código',
+          ca: 'Terminal que tanca la tasca en substituir el TODO per codi',
+          en: 'Terminal closing the task once code replaces the TODO',
+        },
+      },
+    ],
+    year: '2026',
+    status: 'published',
+  },
+  {
     id: 'wooster',
     slug: 'wooster',
     title: {
@@ -170,110 +447,6 @@ export const PROJECTS: ProjectContent[] = [
           es: 'Terminal archivando la repetición del chat y abriendo el reproductor local',
           ca: 'Terminal arxivant la repetició del xat i obrint el reproductor local',
           en: 'Terminal archiving the chat replay and opening the local player',
-        },
-      },
-    ],
-    year: '2026',
-    status: 'published',
-  },
-  {
-    id: 'antevue',
-    slug: 'antevue',
-    title: {
-      es: 'Antevue',
-      ca: 'Antevue',
-      en: 'Antevue',
-    },
-    summary: {
-      es: 'Proyecto de investigación sobre cómo predecir mejor los partidos de fútbol con machine learning y datos profesionales de eventos y tracking. Desplegado en un servidor Linux con Docker, PostgreSQL y Airflow.',
-      ca: 'Projecte de recerca sobre com predir millor els partits de futbol amb machine learning i dades professionals d’esdeveniments i tracking. Desplegat en un servidor Linux amb Docker, PostgreSQL i Airflow.',
-      en: 'Research project on forecasting football matches better with machine learning and professional event and tracking data. Deployed on a Linux server with Docker, PostgreSQL and Airflow.',
-    },
-    highlights: {
-      es: [
-        'Servidor Linux con Docker y PostgreSQL, y cada jornada automatizada con Airflow y systemd',
-        'Datos profesionales de proveedores comerciales, los mismos que usan los clubes: eventos, tracking de jugadores, alineaciones y xG',
-        'Pipeline de datos idempotente, con cada respuesta guardada en bruto y reconciliada hasta que el proveedor deja de corregirla',
-        'Variables por temporada validadas en el tiempo para evitar fugas de información',
-        'Modelos Dixon-Coles y LightGBM ajustados con Optuna, con calibración y backtest',
-      ],
-      ca: [
-        'Servidor Linux amb Docker i PostgreSQL, i cada jornada automatitzada amb Airflow i systemd',
-        'Dades professionals de proveïdors comercials, les mateixes que fan servir els clubs: esdeveniments, tracking de jugadors, alineacions i xG',
-        'Pipeline de dades idempotent, amb cada resposta desada en brut i reconciliada fins que el proveïdor deixa de corregir-la',
-        'Variables per temporada validades en el temps per evitar fuites d’informació',
-        'Models Dixon-Coles i LightGBM ajustats amb Optuna, amb calibratge i backtest',
-      ],
-      en: [
-        'Linux server with Docker and PostgreSQL, and every matchday automated with Airflow and systemd',
-        'Professional data from commercial providers, the same kind clubs use: events, player tracking, lineups and xG',
-        'Idempotent data pipeline: every response is stored raw and reconciled until the provider stops correcting it',
-        'Per-season features validated point in time to avoid information leaks',
-        'Dixon-Coles and LightGBM models tuned with Optuna, with calibration and backtesting',
-      ],
-    },
-    description: {
-      es: [
-        'Antevue es un proyecto de investigación sobre cómo predecir mejor los partidos de fútbol con aprendizaje automático, y sobre qué información del juego mejora de verdad una previsión. No es solo un modelo: es un sistema completo que se despliega, se automatiza y se mantiene en un servidor Linux.',
-        'El servidor ejecuta los servicios en contenedores Docker con PostgreSQL como base de datos. Airflow y un servicio systemd lanzan el ciclo de cada jornada sin intervención manual, Grafana se encarga de la monitorización y las pruebas con pytest se ejecutan en GitHub Actions. Un panel interno en React y FastAPI muestra cada previsión, que queda guardada en un registro inmutable: el rendimiento siempre se mide con previsiones hechas antes del partido.',
-        'Trabaja con datos profesionales de proveedores comerciales: los eventos de cada jugada, el tracking de jugadores y balón, las alineaciones y el xG (goles esperados). Cada respuesta se guarda en bruto con su hash, la ingesta es idempotente y un ciclo de reconciliación vuelve a pedir los partidos hasta que el proveedor deja de corregirlos. Las variables se validan en el tiempo para que el modelo nunca aprenda de información que aún no existía antes del partido, y el entrenamiento se bloquea si no pasan esas comprobaciones.',
-        'Los goles se modelan con Dixon-Coles, un modelo estadístico basado en la distribución de Poisson, y los córners, las tarjetas y las estadísticas de jugadores con LightGBM ajustado con Optuna. Cada modelo pasa calibración y backtest antes de llegar a producción. El proyecto sigue en desarrollo activo: el sistema ya funciona cada jornada mientras se comparan modelos y conjuntos de variables.',
-      ],
-      ca: [
-        'Antevue és un projecte de recerca sobre com predir millor els partits de futbol amb aprenentatge automàtic, i sobre quina informació del joc millora de veritat una previsió. No és només un model: és un sistema complet que es desplega, s’automatitza i es manté en un servidor Linux.',
-        'El servidor executa els serveis en contenidors Docker amb PostgreSQL com a base de dades. Airflow i un servei systemd llancen el cicle de cada jornada sense intervenció manual, Grafana s’encarrega de la monitorització i les proves amb pytest s’executen a GitHub Actions. Un panell intern en React i FastAPI mostra cada previsió, que queda desada en un registre immutable: el rendiment sempre es mesura amb previsions fetes abans del partit.',
-        'Treballa amb dades professionals de proveïdors comercials: els esdeveniments de cada jugada, el tracking de jugadors i pilota, les alineacions i l’xG (gols esperats). Cada resposta es desa en brut amb el seu hash, la ingesta és idempotent i un cicle de reconciliació torna a demanar els partits fins que el proveïdor deixa de corregir-los. Les variables es validen en el temps perquè el model no aprengui mai d’informació que encara no existia abans del partit, i l’entrenament es bloqueja si no passen aquestes comprovacions.',
-        'Els gols es modelen amb Dixon-Coles, un model estadístic basat en la distribució de Poisson, i els còrners, les targetes i les estadístiques de jugadors amb LightGBM ajustat amb Optuna. Cada model passa calibratge i backtest abans d’arribar a producció. El projecte continua en desenvolupament actiu: el sistema ja funciona cada jornada mentre es comparen models i conjunts de variables.',
-      ],
-      en: [
-        'Antevue is a research project on how to forecast football matches better with machine learning, and on which information about the game really improves a forecast. It is more than a model: it is a complete system that is deployed, automated and maintained on a Linux server.',
-        'The server runs the services in Docker containers with PostgreSQL as the database. Airflow and a systemd service launch the matchday cycle without manual steps, Grafana handles monitoring and the pytest suite runs on GitHub Actions. An internal React and FastAPI panel shows every forecast, which lands in an immutable ledger: performance is always measured on forecasts made before kick-off.',
-        'It works with professional data from commercial providers: event data for every action, tracking of the players and the ball, lineups and xG (expected goals). Every response is stored raw with its hash, ingestion is idempotent and a reconciliation loop re-fetches matches until the provider stops correcting them. Features are validated point in time so the model never learns from information that did not exist yet before the match, and training stays blocked until they pass those checks.',
-        'Goals are modelled with Dixon-Coles, a statistical model based on the Poisson distribution, and corners, cards and player statistics with LightGBM tuned by Optuna. Every model goes through calibration and backtesting before it reaches production. The project is under active development: the system already runs every matchday while models and feature sets are still being compared.',
-      ],
-    },
-    logo: 'portfolio/antevue.svg',
-    technologies: [
-      'python',
-      'lightgbm',
-      'optuna',
-      'fastapi',
-      'postgresql',
-      'airflow',
-      'react',
-      'typescript',
-      'docker',
-      'grafana',
-      'pytest',
-      'githubActions',
-    ],
-    repo: {
-      kind: 'closed',
-      note: {
-        es: 'El repositorio y los datos son privados. Puedo explicar la arquitectura o hacer una demostración.',
-        ca: 'El repositori i les dades són privats. Puc explicar l’arquitectura o fer una demostració.',
-        en: 'The repository and the data are private. I can walk through the architecture or give a demo.',
-      },
-    },
-    links: [],
-    demoUrl: null,
-    screenshots: [
-      {
-        src: 'portfolio/antevue-kickoff.png',
-        full: 'portfolio/antevue-kickoff@2x.png',
-        alt: {
-          es: 'Ciclo de una previsión partido por el pitido inicial: lo que se calcula antes del partido y lo que se hace después del final',
-          ca: 'Cicle d’una previsió partit pel xiulet inicial: el que es calcula abans del partit i el que es fa després del final',
-          en: 'Forecast cycle split at kick-off: what is computed before the match and what happens after full time',
-        },
-      },
-      {
-        src: 'portfolio/antevue-architecture.png',
-        full: 'portfolio/antevue-architecture@2x.png',
-        alt: {
-          es: 'Arquitectura de Antevue: de los datos del partido a la previsión, con la puerta de entrenamiento y la infraestructura que la mantiene',
-          ca: 'Arquitectura d’Antevue: de les dades del partit a la previsió, amb la porta d’entrenament i la infraestructura que la manté',
-          en: 'Antevue architecture: from match data to the forecast, with the training gate and the infrastructure that keeps it running',
         },
       },
     ],

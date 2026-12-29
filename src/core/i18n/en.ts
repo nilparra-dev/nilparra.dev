@@ -173,7 +173,8 @@ export const en: Catalog = {
 
   'welcome.title': 'Welcome',
   'welcome.greeting': "Hi, I'm {name}",
-  'welcome.intro': "I'm interested in networks, cybersecurity and artificial intelligence. Here you'll find my projects, my experience and how to get in touch. And yes, the desktop works: windows, files and games, all in your browser.",
+  'welcome.tagline': 'Cybersecurity and systems administration',
+  'welcome.intro': 'I develop OpenCyber, an agent for testing the security of websites and APIs. I also built Antevue, which forecasts football matches from data, and Wooster, which saves Twitch streams with their chat.',
   'welcome.exploreProjects': 'See my projects',
   'welcome.aboutMe': 'About me',
   'welcome.contact': 'Contact',

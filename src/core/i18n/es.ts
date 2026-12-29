@@ -189,7 +189,8 @@ export const es = {
   /* --- Welcome app -------------------------------------------------- */
   'welcome.title': 'Bienvenida',
   'welcome.greeting': 'Hola, soy {name}',
-  'welcome.intro': 'Me interesan las redes, la ciberseguridad y la inteligencia artificial. Aquí tienes mis proyectos, mi experiencia y cómo contactar conmigo. Y sí, el escritorio funciona: ventanas, archivos y juegos, todo en tu navegador.',
+  'welcome.tagline': 'Ciberseguridad y administración de sistemas',
+  'welcome.intro': 'Desarrollo OpenCyber, un agente para auditar la seguridad de webs y API. También creé Antevue, que predice partidos de fútbol con datos, y Wooster, que guarda directos de Twitch con su chat.',
   'welcome.exploreProjects': 'Ver mis proyectos',
   'welcome.aboutMe': 'Sobre mí',
   'welcome.contact': 'Contacto',

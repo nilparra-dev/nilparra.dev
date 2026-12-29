@@ -26,6 +26,9 @@ npm run build
   marked as placeholders on purpose.
 - Icons, cursors, patterns and the browser icons (favicon, ICO, SVGs, PWA sizes) are generated
   from `scripts/`. Run `npm run assets` after touching them and commit the regenerated files.
+- The CV PDFs in `public/cv/` are generated from the texts in `scripts/cv/build.mjs`. Run
+  `node scripts/cv/build.mjs` after changing them, keep them in line with `profile.ts` and update
+  `cvUpdatedAt` there. It needs a local Chrome.
 - The canonical domain is `VITE_SITE_URL`, inlined into `index.html` at build time. Production
   builds take it from `.github/workflows/deploy.yml` (the `SITE_URL` repository variable, else the
   fallback written there); `vite.config.ts` holds the default for local builds. The route in

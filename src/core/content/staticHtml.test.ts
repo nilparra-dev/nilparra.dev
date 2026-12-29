@@ -13,6 +13,12 @@ describe('static profile html', () => {
     for (const link of PROFILE.links) expect(html).toContain(`href="${link.url}"`);
   });
 
+  it('lists the tasks of a job', () => {
+    const [task] = PROFILE.experience[0]?.tasks?.es ?? [];
+    expect(task).toBeTruthy();
+    expect(staticProfileHtml(PROFILE, PROJECTS, 'es')).toContain(`<li>${task}</li>`);
+  });
+
   it('links the source repository', () => {
     expect(staticProfileHtml(PROFILE, PROJECTS, 'en')).toContain(`href="${SITE_REPOSITORY_URL}"`);
   });

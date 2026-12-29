@@ -160,6 +160,13 @@ export function AboutApp({ windowId }: AppRenderProps) {
                     <strong>{pick(job.role, locale)}</strong>
                     <p className="about-period">{pick(job.period, locale)}</p>
                     <p>{pick(job.description, locale)}</p>
+                    {job.tasks && (
+                      <ul className="about-tasks">
+                        {pick(job.tasks, locale).map((task) => (
+                          <li key={task}>{task}</li>
+                        ))}
+                      </ul>
+                    )}
                   </div>
                 </li>
               ))}

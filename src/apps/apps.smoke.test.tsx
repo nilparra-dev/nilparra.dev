@@ -143,9 +143,10 @@ describe('applications', () => {
     expect(await screen.findByRole('heading', { name: 'Mis proyectos' })).toBeTruthy();
 
     // The projects are tabs across the top; the first one is selected.
-    expect(screen.getByRole('tab', { name: 'Wooster' }).getAttribute('aria-selected')).toBe('true');
+    expect(screen.getByRole('tab', { name: 'OpenCyber' }).getAttribute('aria-selected')).toBe('true');
+    fireEvent.click(screen.getByRole('tab', { name: 'Wooster' }));
 
-    // The published project leads with its mark and its main action.
+    // A published project leads with its mark and its main action.
     expect(screen.getByRole('heading', { name: 'Wooster' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Abrir en GitHub' }).getAttribute('href')).toBe(
       'https://github.com/nilparra-dev/wooster',
@@ -174,7 +175,7 @@ describe('applications', () => {
         <ProjectsWithWindows />
       </Providers>,
     );
-    await screen.findByRole('heading', { name: 'Wooster' });
+    fireEvent.click(await screen.findByRole('tab', { name: 'Wooster' }));
 
     // The first capture leads, with its caption and position under it.
     expect(screen.getByRole('button', { name: /^Ampliar captura: Reproductor local/ })).toBeTruthy();

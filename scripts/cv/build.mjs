@@ -19,6 +19,7 @@ const LINKS = {
   wooster: ['github.com/nilparra-dev/wooster', 'https://github.com/nilparra-dev/wooster'],
 };
 
+/** The texts go into the page as HTML, so an ampersand is written `&amp;`. */
 const CVS = {
   es: {
     tagline: 'Ciberseguridad · Administración de sistemas · Linux',
@@ -107,7 +108,7 @@ const CVS = {
     profile:
       'Cybersecurity and automation intern at SERHS and second-year ASIX student. I like understanding how systems work and tracing problems to their source. In my own projects, I manage a Linux server, automate tasks and develop open source tools.',
     jobs: [
-      ['SERHS', 'Pineda de Mar', 'Cybersecurity & Automation Intern', 'Nov 2026 – present', [
+      ['SERHS', 'Pineda de Mar', 'Cybersecurity &amp; Automation Intern', 'Nov 2026 – present', [
         'Internal tool development and integration with other platforms.',
         'Task automation with scripts.',
         'Endpoint monitoring and patch management.',
@@ -181,7 +182,7 @@ function html(lang, cv) {
 <h2>${profile}</h2><p>${cv.profile}</p>
 <h2>${experience}</h2>${cv.jobs
     .map(([company, place, role, period, tasks]) =>
-      `<div class="item">${row(`<strong>${company}</strong>`, place)}${row(`<em>${role.replace('&', '&amp;')}</em>`, period)}<ul>${tasks.map((task) => `<li>${task}</li>`).join('')}</ul></div>`)
+      `<div class="item">${row(`<strong>${company}</strong>`, place)}${row(`<em>${role}</em>`, period)}<ul>${tasks.map((task) => `<li>${task}</li>`).join('')}</ul></div>`)
     .join('')}
 <h2>${education}</h2>${row('<strong>Institut Sa Palomera</strong>', 'Blanes')}${cv.studies
     .map(([title, period, status]) => `${row(`<em>${title}</em>`, period)}<p class="status">${status}</p>`)

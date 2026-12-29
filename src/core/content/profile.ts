@@ -126,16 +126,22 @@ export const PROFILE: ProfileContent = {
 
   bio: {
     es: [
-      'Hago prácticas de ciberseguridad y automatización en SERHS mientras curso segundo de ASIX en el Institut Sa Palomera, en Blanes. Me interesan la administración de redes, la ciberseguridad y la inteligencia artificial.',
-      'Me gusta entender cómo funcionan los sistemas y encontrar la causa de un problema antes de buscar la solución. Fuera de clase lo aplico en proyectos propios: OpenCyber, un agente de terminal para pruebas de seguridad web, Tonka, una herramienta para seguir tareas con Git, y Antevue, un sistema de machine learning para predecir partidos de fútbol, que despliego y mantengo en un servidor Linux.',
+      'Me apasiona la ciberseguridad. Me gusta entender cómo funcionan los sistemas, identificar sus vulnerabilidades y buscar formas nuevas de protegerlos.',
+      'Hago prácticas de ciberseguridad y automatización en SERHS mientras curso segundo de ASIX en el Institut Sa Palomera, en Blanes.',
+      'Fuera de clase hago proyectos propios. Desarrollo OpenCyber, un agente para auditar la seguridad de webs y API, y Tonka, una herramienta para seguir tareas con Git. También he publicado Wooster, una herramienta para VODs de Twitch, y he hecho Antevue, un proyecto de predicción de partidos de fútbol con machine learning.',
+      'Me gusta experimentar: probar enfoques distintos, comparar resultados y quedarme con lo que funciona.',
     ],
     ca: [
-      'Faig pràctiques de ciberseguretat i automatització a SERHS mentre curso segon d’ASIX a l’Institut Sa Palomera, a Blanes. M’interessen l’administració de xarxes, la ciberseguretat i la intel·ligència artificial.',
-      'M’agrada entendre com funcionen els sistemes i trobar la causa d’un problema abans de buscar-ne la solució. Fora de classe ho aplico en projectes propis: OpenCyber, un agent de terminal per a proves de seguretat web, Tonka, una eina per seguir tasques amb Git, i Antevue, un sistema de machine learning per predir partits de futbol, que desplego i mantinc en un servidor Linux.',
+      'M’apassiona la ciberseguretat. M’agrada entendre com funcionen els sistemes, identificar-ne les vulnerabilitats i buscar maneres noves de protegir-los.',
+      'Faig pràctiques de ciberseguretat i automatització a SERHS mentre curso segon d’ASIX a l’Institut Sa Palomera, a Blanes.',
+      'Fora de classe faig projectes propis. Desenvolupo OpenCyber, un agent per auditar la seguretat de webs i API, i Tonka, una eina per seguir tasques amb Git. També he publicat Wooster, una eina per a VODs de Twitch, i he fet Antevue, un projecte de predicció de partits de futbol amb machine learning.',
+      'M’agrada experimentar: provar enfocaments diferents, comparar resultats i quedar-me amb el que funciona.',
     ],
     en: [
-      'I am a cybersecurity and automation intern at SERHS while I finish my second year of ASIX, a two-year vocational programme in networked computer systems administration, at Institut Sa Palomera in Blanes. I am interested in network administration, cybersecurity and artificial intelligence.',
-      'I like understanding how systems work and finding the cause of a problem before looking for a fix. Outside class I put that into practice in my own projects: OpenCyber, a terminal agent for web security testing, Tonka, a tool for tracking work with Git, and Antevue, a machine learning system for forecasting football matches, which I deploy and maintain on a Linux server.',
+      'I am passionate about cybersecurity. I like understanding how systems work, identifying their vulnerabilities and finding new ways to protect them.',
+      'I am a cybersecurity and automation intern at SERHS while I finish my second year of ASIX, a vocational programme in networked computer systems administration, at Institut Sa Palomera in Blanes.',
+      'Outside class I build my own projects. I develop OpenCyber, an agent for testing the security of websites and APIs, and Tonka, a tool for tracking work with Git. I also published Wooster, a Twitch VOD tool, and built Antevue, a machine learning project that forecasts football matches.',
+      'I like experimenting: trying different approaches, comparing results and keeping what works.',
     ],
   },
 

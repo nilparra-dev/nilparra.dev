@@ -174,7 +174,7 @@ export const en: Catalog = {
   'welcome.title': 'Welcome',
   'welcome.greeting': "Hi, I'm {name}",
   'welcome.tagline': 'Cybersecurity and systems administration',
-  'welcome.intro': 'I built Wooster to save Twitch streams and watch them back with the chat in sync. With Antevue, I wanted to find out which data helps predict the outcome of a football match.',
+  'welcome.intro': 'I develop OpenCyber, an agent for testing the security of websites and APIs. I also built Antevue, which forecasts football matches from data, and Wooster, which saves Twitch streams with their chat.',
   'welcome.exploreProjects': 'See my projects',
   'welcome.aboutMe': 'About me',
   'welcome.contact': 'Contact',

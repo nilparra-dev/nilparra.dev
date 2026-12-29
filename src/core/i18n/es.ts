@@ -190,7 +190,7 @@ export const es = {
   'welcome.title': 'Bienvenida',
   'welcome.greeting': 'Hola, soy {name}',
   'welcome.tagline': 'Ciberseguridad y administración de sistemas',
-  'welcome.intro': 'Creé Wooster para guardar directos de Twitch y volver a verlos con el chat sincronizado. Con Antevue quise averiguar qué datos ayudan a predecir el resultado de un partido de fútbol.',
+  'welcome.intro': 'Desarrollo OpenCyber, un agente para auditar la seguridad de webs y API. También creé Antevue, que predice partidos de fútbol con datos, y Wooster, que guarda directos de Twitch con su chat.',
   'welcome.exploreProjects': 'Ver mis proyectos',
   'welcome.aboutMe': 'Sobre mí',
   'welcome.contact': 'Contacto',

@@ -87,9 +87,11 @@ export function staticProfileHtml(
     lines.push(`<h2>${text(catalog['about.experience'])}</h2>`);
     lines.push('<ul>');
     for (const job of profile.experience) {
+      const tasks = job.tasks ? pick(job.tasks, locale).filter(real) : [];
+      const taskList = tasks.length > 0 ? `<ul>${tasks.map((task) => `<li>${text(task)}</li>`).join('')}</ul>` : '';
       lines.push(
         `<li>${text(pick(job.role, locale))}, ${text(job.company)} (${text(pick(job.period, locale))}). ` +
-          `${text(pick(job.description, locale))}</li>`,
+          `${text(pick(job.description, locale))}${taskList}</li>`,
       );
     }
     lines.push('</ul>');

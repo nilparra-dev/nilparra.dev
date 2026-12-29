@@ -35,6 +35,8 @@ export interface ExperienceEntry {
   company: string;
   companyLogo: string;
   description: Localized<string>;
+  /** Work done in the job, one bullet each. Add new ones as they happen. */
+  tasks?: Localized<string[]>;
 }
 
 export interface SkillEntry {
@@ -90,7 +92,7 @@ export const PROFILE: ProfileContent = {
     ca: 'cv/nil-parra-cv-ca.pdf',
     en: 'cv/nil-parra-cv-en.pdf',
   },
-  cvUpdatedAt: '2026-09-26',
+  cvUpdatedAt: '2026-12-29',
 
   links: [
     {
@@ -124,19 +126,16 @@ export const PROFILE: ProfileContent = {
 
   bio: {
     es: [
-      'Estudio segundo de ASIX en el Institut Sa Palomera, en Blanes. Me interesan la administración de redes, la ciberseguridad y la inteligencia artificial.',
-      'Me gusta entender cómo funcionan los sistemas y encontrar la causa de un problema antes de buscar la solución. Fuera de clase lo aplico en proyectos propios: una herramienta de línea de comandos publicada en npm y un sistema de machine learning para predecir partidos de fútbol, que despliego y mantengo en un servidor Linux.',
-      'Al terminar ASIX quiero continuar con el curso de especialización en Inteligencia Artificial y Big Data.',
+      'Hago prácticas de ciberseguridad y automatización en SERHS mientras curso segundo de ASIX en el Institut Sa Palomera, en Blanes. Me interesan la administración de redes, la ciberseguridad y la inteligencia artificial.',
+      'Me gusta entender cómo funcionan los sistemas y encontrar la causa de un problema antes de buscar la solución. Fuera de clase lo aplico en proyectos propios: OpenCyber, un agente de terminal para pruebas de seguridad web, Tonka, una herramienta para seguir tareas con Git, y Antevue, un sistema de machine learning para predecir partidos de fútbol, que despliego y mantengo en un servidor Linux.',
     ],
     ca: [
-      'Estudio segon d’ASIX a l’Institut Sa Palomera, a Blanes. M’interessen l’administració de xarxes, la ciberseguretat i la intel·ligència artificial.',
-      'M’agrada entendre com funcionen els sistemes i trobar la causa d’un problema abans de buscar-ne la solució. Fora de classe ho aplico en projectes propis: una eina de línia d’ordres publicada a npm i un sistema de machine learning per predir partits de futbol, que desplego i mantinc en un servidor Linux.',
-      'Quan acabi ASIX vull continuar amb el curs d’especialització en Intel·ligència Artificial i Big Data.',
+      'Faig pràctiques de ciberseguretat i automatització a SERHS mentre curso segon d’ASIX a l’Institut Sa Palomera, a Blanes. M’interessen l’administració de xarxes, la ciberseguretat i la intel·ligència artificial.',
+      'M’agrada entendre com funcionen els sistemes i trobar la causa d’un problema abans de buscar-ne la solució. Fora de classe ho aplico en projectes propis: OpenCyber, un agent de terminal per a proves de seguretat web, Tonka, una eina per seguir tasques amb Git, i Antevue, un sistema de machine learning per predir partits de futbol, que desplego i mantinc en un servidor Linux.',
     ],
     en: [
-      'I am in my second year of ASIX, a two-year vocational programme in networked computer systems administration, at Institut Sa Palomera in Blanes. I am interested in network administration, cybersecurity and artificial intelligence.',
-      'I like understanding how systems work and finding the cause of a problem before looking for a fix. Outside class I put that into practice in my own projects: a command-line tool published on npm and a machine learning system for forecasting football matches, which I deploy and maintain on a Linux server.',
-      'After ASIX I plan to take the specialisation course in Artificial Intelligence and Big Data.',
+      'I am a cybersecurity and automation intern at SERHS while I finish my second year of ASIX, a two-year vocational programme in networked computer systems administration, at Institut Sa Palomera in Blanes. I am interested in network administration, cybersecurity and artificial intelligence.',
+      'I like understanding how systems work and finding the cause of a problem before looking for a fix. Outside class I put that into practice in my own projects: OpenCyber, a terminal agent for web security testing, Tonka, a tool for tracking work with Git, and Antevue, a machine learning system for forecasting football matches, which I deploy and maintain on a Linux server.',
     ],
   },
 
@@ -199,9 +198,29 @@ export const PROFILE: ProfileContent = {
       company: 'SERHS',
       companyLogo: 'experience/serhs.png',
       description: {
-        es: 'Prácticas de ciberseguridad y automatización en la sede de SERHS en Pineda de Mar. Presencial.',
-        ca: 'Pràctiques de ciberseguretat i automatització a la seu de SERHS a Pineda de Mar. Presencial.',
-        en: 'Cybersecurity and automation internship at the SERHS office in Pineda de Mar. On-site.',
+        es: 'Prácticas en la sede de Pineda de Mar. Presencial.',
+        ca: 'Pràctiques a la seu de Pineda de Mar. Presencial.',
+        en: 'Internship at the Pineda de Mar office. On-site.',
+      },
+      tasks: {
+        es: [
+          'Desarrollo de herramientas internas e integración con otras plataformas.',
+          'Automatización de tareas con scripts.',
+          'Monitorización de equipos y gestión de parches.',
+          'Análisis de datos con Power BI.',
+        ],
+        ca: [
+          'Desenvolupament d’eines internes i integració amb altres plataformes.',
+          'Automatització de tasques amb scripts.',
+          'Monitoratge d’equips i gestió de pedaços.',
+          'Anàlisi de dades amb Power BI.',
+        ],
+        en: [
+          'Internal tool development and integration with other platforms.',
+          'Task automation with scripts.',
+          'Endpoint monitoring and patch management.',
+          'Data analysis with Power BI.',
+        ],
       },
     },
     {
@@ -218,9 +237,23 @@ export const PROFILE: ProfileContent = {
       company: 'iDiomund, SL',
       companyLogo: 'experience/idiomund.png',
       description: {
-        es: 'Puesta a punto de equipos informáticos para la venta: desmontaje, sustitución y ampliación de componentes como la memoria RAM, configuración de los equipos y diagnóstico y reparación de averías. Documentación del estado de cada equipo configurado en el ERP Odoo, junto con la preparación y el seguimiento de los pedidos. Blanes, presencial.',
-        ca: 'Posada a punt d’equips informàtics per a la venda: desmuntatge, substitució i ampliació de components com la memòria RAM, configuració dels equips i diagnòstic i reparació d’avaries. Documentació de l’estat de cada equip configurat a l’ERP Odoo, juntament amb la preparació i el seguiment de les comandes. Blanes, presencial.',
-        en: 'Prepared computers for sale: disassembly, component replacement and upgrades such as RAM, system configuration, and fault diagnosis and repair. Documented the state of each configured computer in the Odoo ERP, alongside preparing and tracking orders. Blanes, on-site.',
+        es: 'Prácticas en Blanes. Presencial.',
+        ca: 'Pràctiques a Blanes. Presencial.',
+        en: 'Work placement in Blanes. On-site.',
+      },
+      tasks: {
+        es: [
+          'Montaje, configuración y reparación de equipos.',
+          'Gestión de pedidos y catálogo en el ERP Odoo.',
+        ],
+        ca: [
+          'Muntatge, configuració i reparació d’equips.',
+          'Gestió de comandes i catàleg a l’ERP Odoo.',
+        ],
+        en: [
+          'Computer assembly, configuration and repair.',
+          'Order and catalogue management in the Odoo ERP.',
+        ],
       },
     },
   ],
